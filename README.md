@@ -9,8 +9,4 @@ The script checks its probability calculations by enumerating outcomes. Running 
 - [calculate_probabilities.py](calculate_probabilities.py)
 - [shooting_counts.csv](shooting_counts.csv)
 
-## Sources and reuse
 
-The analysis cites [Dhaval Rupapara’s NBA dataset](https://www.kaggle.com/datasets/dhavalrupapara/nba-2023-player-shot-dataset). The right to redistribute the supplied subset could not be verified. The presentation uses a course template.
-
-Developed by Sverker during Udacity coursework with assistance from OpenAI Codex. This portfolio selection omits the original teaching materials and full course submissions. [Course terms](https://www.udacity.com/en-US/legal/terms-of-use) apply to the educational content.
